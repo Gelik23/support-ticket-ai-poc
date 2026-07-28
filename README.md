@@ -50,7 +50,5 @@ Demo показывает три пути:
 - [ML/LLM-дизайн](docs/ml.md)
 - [Мониторинг](docs/monitoring.md)
 - [Highload, privacy и risk](docs/risks-and-ops.md)
-- [Продукт и экономика](docs/product.md)
 - [Использование AI](AI_USAGE.md)
 - [Саморевью](SELF_REVIEW.md)
-
