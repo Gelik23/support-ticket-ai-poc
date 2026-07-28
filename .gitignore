@@ -3,6 +3,4 @@ __pycache__/
 .pytest_cache/
 .venv/
 audit/*.jsonl
-!audit/.gitkeep
 .DS_Store
-
