@@ -1,0 +1,9 @@
+[project]
+name = "support-ticket-automation-poc"
+version = "0.1.0"
+description = "Offline PoC for safe support-ticket triage"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
